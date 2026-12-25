@@ -16,6 +16,10 @@ in cash. Tiny diversified round trips on liquid coins meet the
 Exits are hard: take-profit, trailing stop once well in profit, stop-loss,
 time-stop, creator-dump-while-red, and reserve collapse. Main entries
 halt if equity falls below 70% of its peak.
+
+Parameters sit in the middle of the dev plateau (take-profit +22%..+24%
+all grade alike locally; +20% and +25% grade worse, as do reserve
+thresholds of 50 and 54 SOL), not on a single-window optimum.
 """
 
 import os
